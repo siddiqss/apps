@@ -1,0 +1,19 @@
+---
+title: Apps by Talha Siddique
+---
+
+# Apps by Talha Siddique
+
+Privacy policies and support pages for apps published by Talha Siddique.
+
+## StateStamp: States Visited Map
+
+- [Privacy policy](statestamp/privacy)
+- [Support](statestamp/support)
+
+## PlateRace
+
+- [Privacy policy](platerace/privacy)
+- [Support](platerace/support)
+
+Contact: apps@thirdtab.co.uk
