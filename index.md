@@ -16,4 +16,9 @@ Privacy policies and support pages for apps published by Talha Siddique.
 - [Privacy policy](platerace/privacy)
 - [Support](platerace/support)
 
+## Whose Deal?
+
+- [Privacy policy](whosedeal/privacy)
+- [Support](whosedeal/support)
+
 Contact: apps@thirdtab.co.uk
