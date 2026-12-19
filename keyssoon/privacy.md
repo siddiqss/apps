@@ -4,13 +4,13 @@ title: Keys Soon privacy policy
 
 # Keys Soon privacy policy
 
-Effective date: December 19, 2026
+Effective date: December 20, 2026
 
 Keys Soon is a supervised-driving log for teens with a learner's permit and the adults who ride along. It is published by Talha Siddique ("we").
 
 ## What stays on your device
 
-Keys Soon has no accounts. Your log is stored on your device: the teen's first name and permit date, supervisors, drives (start and end times, pauses, conditions, notes), and your settings. If you do not use family sharing, none of this is sent to us.
+You do not need an account to use Keys Soon. Your log is stored on your device: the teen's first name and permit date, supervisors, drives (start and end times, pauses, conditions, notes), and your settings. If you use neither family sharing nor Sign in with Apple, none of this is sent to us.
 
 ## Family sharing (optional)
 
@@ -18,9 +18,17 @@ If you create or join a family code so that more than one phone can share the sa
 
 Google's privacy policy: <https://policies.google.com/privacy>
 
+## Sign in with Apple (optional)
+
+If you choose "Keep your log safe", your Keys Soon account is linked to your Apple ID so the log can come back on a new phone or after reinstalling. We ask Apple for no name and no email; we receive only an identifier Apple makes for Keys Soon. Your log is then kept online even if only one phone uses it, together with this phone's settings (role, appearance, reminder switches). You can sign out in Settings; the log stays on the phone. "Delete family data" deletes the online copy and the account and asks Apple to remove Keys Soon's access.
+
 ## Analytics
 
-We use Google Analytics for Firebase to understand how the app is used. Our events carry labels only, such as the state code, whether the phone belongs to a teen or a parent, the plan chosen, or the type of export. They never include names, notes, drive times, places or hours. Firebase also records an app instance identifier, automatic events such as app opens, screen views and in-app purchases (product and price), and an approximate location derived from the IP address. The app is built without the advertising identifier, and analytics is not linked to your family's log.
+Keys Soon uses Google Firebase Analytics to learn which features are used. It counts actions such as "drive saved", "export made" or "paywall viewed". Each one carries only labels, such as your state's code, parent or teen, and the plan picked. It never carries names, dates of birth, permit dates, notes, licence numbers or the family code. These events are tied to a random ID made on your phone. If you use family sync, they are also tied to the family's random sync IDs. Firebase also records the app's own events (first open, sessions, in-app purchases with product and price) and a rough location from the internet address. "Delete family data" makes the phone start again with a new random ID. Keys Soon does not use the advertising ID, does not track you across other apps and websites, and does not sell data.
+
+## Crash reports
+
+If the app crashes, Google Firebase Crashlytics sends us a crash report with the same random ID. The report includes where in the code it crashed, the device model, the iOS and app versions, and the phone's memory and storage at the time. It holds nothing from your log.
 
 ## Motion activity
 
@@ -45,7 +53,7 @@ Keys Soon is meant for families with a teen who is learning to drive, usually ag
 ## Deleting your data
 
 - On your device: open Settings in the app and tap Delete family data, or delete the app. Make a backup first if you may want the log back.
-- Family sharing: if your family used a family code, email us at the address below (include your family code if you still have it) and we will delete the family's copy stored in Google Firebase. Other linked phones keep what is already on them but stop syncing.
+- Online copy: if your log is shared with a family code or kept safe with Sign in with Apple, Delete family data in the app also deletes the family's copy stored in Google Firebase and the account, and makes analytics start again with a new random ID. Other linked phones keep what is already on them but stop syncing. You can also email us at the address below and we will delete it for you.
 - Backups and exports you create are files you control; delete them wherever you saved them.
 
 ## Changes
