@@ -21,4 +21,9 @@ Privacy policies and support pages for apps published by Talha Siddique.
 - [Privacy policy](whosedeal/privacy)
 - [Support](whosedeal/support)
 
+## Keys Soon
+
+- [Privacy policy](keyssoon/privacy)
+- [Support](keyssoon/support)
+
 Contact: apps@thirdtab.co.uk
