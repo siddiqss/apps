@@ -31,4 +31,9 @@ Privacy policies and support pages for apps published by Talha Siddique.
 - [Privacy policy](whelpwatch/privacy)
 - [Support](whelpwatch/support)
 
+## Saving Seal
+
+- [Privacy policy](savingseal/privacy)
+- [Support](savingseal/support)
+
 Contact: apps@thirdtab.co.uk
