@@ -12,11 +12,11 @@ Whelp Watch is a record book for people who breed dogs. It is published by Talha
 
 You do not need an account to use Whelp Watch. Your records are stored on your device: dogs, heats, test results, matings, pregnancies, whelping times, litters, puppies, weights, temperatures, feeding, treatments, milestones, notes, reminders, new-owner details, expenses and your settings. If you use neither kennel sharing nor cloud backup, none of these records are sent to us.
 
-Photos and documents you add always stay on the phone that added them. They are never sent to us, even if you use kennel sharing or cloud backup.
+Full-size photos and documents you add always stay on the phone that added them. If you use kennel sharing or cloud backup, a small copy of each dog's and puppy's profile picture is stored online with that animal's record, so it shows on linked phones and comes back after reinstalling.
 
 ## Kennel sharing (optional)
 
-If you create or join a kennel code so that more than one phone can share the same records, the app signs in to Google Firebase anonymously. This creates a random user ID; it does not use your email address, phone number or name. The kennel's records are then stored in Google Firebase (Cloud Firestore) so the linked phones stay in sync. This includes the records listed above, except photos and documents. It also includes your kennel name, your vet's name and phone number, the owners of outside dogs, and a new owner's name, phone number, email address and postal address, but only if you enter them. The records are stored under the kennel's random ID together with the anonymous user IDs of the linked phones, and only phones linked to the kennel can read them.
+If you create or join a kennel code so that more than one phone can share the same records, the app signs in to Google Firebase anonymously. This creates a random user ID; it does not use your email address, phone number or name. The kennel's records are then stored in Google Firebase (Cloud Firestore) so the linked phones stay in sync. This includes the records listed above and the small copy of each dog's and puppy's profile picture, but not full-size photos or documents. It also includes your kennel name, your vet's name and phone number, the owners of outside dogs, and a new owner's name, phone number, email address and postal address, but only if you enter them. The records are stored under the kennel's random ID together with the anonymous user IDs of the linked phones, and only phones linked to the kennel can read them.
 
 If someone in the kennel has bought Whelp Watch Pro, the kind of plan and the date it ends are stored with the kennel so the other linked phones can use it.
 
@@ -40,7 +40,7 @@ If the app crashes, Google Firebase Crashlytics sends us a crash report with the
 
 ## Camera and photos
 
-The app uses the camera only when you take a photo for a record, and sees only the photos you choose.
+The app uses the camera only when you take a photo for a record, and sees only the photos you choose. What happens to them is described under "What stays on your device".
 
 ## Purchases
 

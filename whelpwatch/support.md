@@ -23,13 +23,15 @@ Open the Whelp Watch Pro screen from the Kennel tab and tap Restore purchases. U
 In the iPhone Settings app, tap your name, then Subscriptions, then Whelp Watch.
 
 **How do I back up my records or move them to a new phone?**
-Open Kennel and tap Save a backup file, then keep the file somewhere safe, such as iCloud Drive. On the new phone, tap Restore from a backup file. Restoring replaces the records on that phone. Photos and documents are not in the backup file.
+Tap Continue with Apple on the first screen, in Settings or in Kennel. Cloud backup is free and saves every change. On the new phone, or after reinstalling, tap Continue with Apple with the same Apple Account and your kennel comes back.
+
+You can also keep a copy as a file: open Kennel and tap Save a backup file, then keep the file somewhere safe, such as iCloud Drive. On the new phone, tap Restore from a backup file. Restoring replaces the records on that phone. Full-size photos and documents are in neither the cloud backup nor the backup file.
 
 **How do I get my records out?**
 Open Kennel and pick a spreadsheet (CSV) export. It is free, at any time.
 
 **Where is my data stored?**
-On your device. If you use kennel sharing or cloud backup, the records are also stored in Google Firebase. Photos and documents stay on the phone that added them. See the privacy policy for details.
+On your device. If you use kennel sharing or cloud backup, the records are also stored in Google Firebase. That includes a small copy of each dog's and puppy's profile picture. Full-size photos and documents stay on the phone that added them. See the privacy policy for details.
 
 **How do I delete my data?**
 Open Settings and tap Delete everything on this phone. If you used kennel sharing or cloud backup, first open Kennel sharing and tap Delete the cloud copy.
